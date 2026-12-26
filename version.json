@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "5.2",
-  "apk_url": "https://raw.githubusercontent.com/ibfathy-source/recorder-releases/main/recorder-v5.2.apk",
-  "note": "FLAC وAAC + مجلدات + إزالة صمت + استيراد + استكمال + تثبيت"
+  "versionCode": 25,
+  "versionName": "5.3",
+  "apk_url": "https://raw.githubusercontent.com/ibfathy-source/recorder-releases/main/recorder-v5.3.apk",
+  "note": "قص المحدد مباشرة + إصلاح رقم المدة + مجلدات متعددة ونقل"
 }
