@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "5.3",
-  "apk_url": "https://raw.githubusercontent.com/ibfathy-source/recorder-releases/main/recorder-v5.3.apk",
-  "note": "قص المحدد مباشرة + إصلاح رقم المدة + مجلدات متعددة ونقل"
+  "versionCode": 27,
+  "versionName": "5.5",
+  "apk_url": "https://raw.githubusercontent.com/ibfathy-source/recorder-releases/main/recorder-v5.5.apk",
+  "note": "احذف المحدد بارز + مدة الناتج + حذف عدة مقاطع"
 }
