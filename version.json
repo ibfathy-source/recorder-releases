@@ -1,6 +1,1 @@
-{
-  "versionCode": 27,
-  "versionName": "5.5",
-  "apk_url": "https://raw.githubusercontent.com/ibfathy-source/recorder-releases/main/recorder-v5.5.apk",
-  "note": "احذف المحدد بارز + مدة الناتج + حذف عدة مقاطع"
-}
+{"versionCode":29,"versionName":"5.7","apk_url":"https://raw.githubusercontent.com/ibfathy-source/recorder-releases/main/recorder-v5.7.apk","note":"تسميع المايك لايف على الهيدفون وقت التسجيل + خيار التسجيل الخام"}
