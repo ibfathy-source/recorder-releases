@@ -1,1 +1,6 @@
-{"versionCode":49,"versionName":"6.2.6","apk_url":"https://raw.githubusercontent.com/ibfathy-source/recorder-releases/main/recorder-v6.2.6.apk","note":"إصلاح التسميع مع وضع عدم الإزعاج + اختيار مخرج التسميع + ترجمة كاملة + خط هيدر أكبر"}
+{
+  "versionCode": 62,
+  "versionName": "6.3.12",
+  "apk_url": "https://raw.githubusercontent.com/ibfathy-source/recorder-releases/main/recorder-v6.3.12.apk",
+  "note": "تثبيت آمن على أندرويد + اختيار مكان الحفظ أول مرة + حفظ أوتوماتيك بعد كده + إصلاح الحذف وإعادة التسمية"
+}
